@@ -7,6 +7,7 @@ Publieke, geversioneerde teksten van de contractdocumenten van Cashplannr BV
 | :- | :- | :- |
 | Algemene voorwaarden (SaaS en implementatie) | `terms/` | [cashplannr.com/voorwaarden](https://cashplannr.com/voorwaarden) |
 | Verwerkersovereenkomst (artikel 28 AVG) | `dpa/` | [cashplannr.com/verwerkersovereenkomst](https://cashplannr.com/verwerkersovereenkomst) |
+| Wederzijdse geheimhoudingsovereenkomst (NDA) | `nda/` | [cashplannr.com/geheimhoudingsovereenkomst](https://cashplannr.com/geheimhoudingsovereenkomst) |
 
 ## Structuur
 
@@ -24,11 +25,11 @@ Eén bestand per document, taal en versie:
 
 ## English
 
-Public, versioned texts of Cashplannr's general terms and conditions (`terms/`) and data processing agreement (`dpa/`). One file per document, language and version (`<document>/<language>/<YYYY-MM-DD>.md`); published versions are never edited. The Dutch text (`nl`) is binding; `fr` and `en` are translations.
+Public, versioned texts of Cashplannr's general terms and conditions (`terms/`), data processing agreement (`dpa/`) and mutual non-disclosure agreement (`nda/`). One file per document, language and version (`<document>/<language>/<YYYY-MM-DD>.md`); published versions are never edited. The Dutch text (`nl`) is binding; `fr` and `en` are translations.
 
 ## Français
 
-Textes publics et versionnés des conditions générales (`terms/`) et de l'accord de sous-traitance (`dpa/`) de Cashplannr. Un fichier par document, langue et version (`<document>/<langue>/<AAAA-MM-JJ>.md`) ; une version publiée n'est jamais modifiée. Le texte néerlandais (`nl`) fait foi ; `fr` et `en` sont des traductions.
+Textes publics et versionnés des conditions générales (`terms/`), de l'accord de sous-traitance (`dpa/`) et de l'accord de confidentialité mutuel (`nda/`) de Cashplannr. Un fichier par document, langue et version (`<document>/<langue>/<AAAA-MM-JJ>.md`) ; une version publiée n'est jamais modifiée. Le texte néerlandais (`nl`) fait foi ; `fr` et `en` sont des traductions.
 
 ## Contact
 
